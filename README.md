@@ -28,6 +28,7 @@
 - [Connected Papers](https://www.connectedpapers.com) — 输入一篇论文，查看相似论文的关系图。
 - [Undermind](https://www.undermind.ai) — 根据研究问题搜索相关论文，适合逐步缩小检索范围。
 - [Anara（原 Unriddle）](https://anara.com/) — 把文档阅读、笔记和写作放在一起。
+- [Orkas](https://orkas.ai/agents/deep-researcher/?lang=zh&source=gh_fkphd) — 用桌面 DeepResearcher 从自选资料整理带引用的综述草稿，并标出有分歧或待核对的证据；桌面核心免费，可接支持的模型服务，模型可能按用量收费。
 
 ## 文献检索与发现
 
