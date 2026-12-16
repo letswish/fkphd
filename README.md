@@ -37,6 +37,7 @@
 - [arXiv](https://arxiv.org) — 预印本平台，数学、物理和计算机等方向经常用。
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov) — 生物医学方向的文献检索入口。
 - [Paperity](https://paperity.org) — 聚合开放获取期刊和论文。
+-  [JournalCompass](https://journalcompass.com) — 免费中英双语期刊检索与 AI 选刊助手，收录 43,499 本 SCI/SSCI 期刊，可查 CAS 分区、影响因子、审稿时间与 APC/OA，投稿前选刊时用。
 
 ## 文献管理
 
