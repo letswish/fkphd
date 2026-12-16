@@ -38,6 +38,7 @@
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov) — 生物医学方向的文献检索入口。
 - [Paperity](https://paperity.org) — 聚合开放获取期刊和论文。
 -  [JournalCompass](https://journalcompass.com) — 免费中英双语期刊检索与 AI 选刊助手，收录 43,499 本 SCI/SSCI 期刊，可查 CAS 分区、影响因子、审稿时间与 APC/OA，投稿前选刊时用。
+- [Health Vietnam](https://healthvietnam.com) — 免费多语言循证医学百科（960+ A–Z 词条）与 16 款 WHO 亚太标准临床计算器，附开源 [MCP 与 Agent Skills](https://github.com/healthvietnam/healthvietnam.com) 供健康科研参考。
 
 ## 文献管理
 
