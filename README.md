@@ -72,6 +72,7 @@
 
 - [Toggl Track](https://toggl.com/track/) — 记录做不同事情花了多少时间。
 - [Pomofocus](https://pomofocus.io) — 打开就能用的浏览器番茄钟。
+- [mituan 投稿追踪](https://tracker.eonmaze.com/zh/) — 投完稿不用隔几天就登录投稿系统看状态：Edge / Chrome 插件，登录一次 ScholarOne、Editorial Manager 等系统，它定时查询，状态变了就提醒。免费，不用注册。
 
 ## 参与贡献
 
